@@ -1,0 +1,41 @@
+.home {
+  min-height: 600px;
+  background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1598033129183-c4f50c736f10")
+    center/cover;
+
+  display: flex;
+  align-items: center;
+  padding: 50px 8%;
+  color: white;
+}
+
+.home-content {
+  max-width: 550px;
+}
+
+.home-content > p:first-child {
+  color: #c6a878;
+  letter-spacing: 3px;
+}
+
+.home h1 {
+  font-size: 55px;
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+.home h1 i {
+  color: #c6a878;
+  font-family: Georgia, serif;
+}
+
+.home-content a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 25px;
+  background: #c6a878;
+  color: black;
+  text-decoration: none;
+}

@@ -1,0 +1,56 @@
+.contact {
+  display: flex;
+  gap: 50px;
+  padding: 90px 8%;
+  background: #11100e;
+  color: white;
+}
+
+.contact-info {
+  width: 50%;
+}
+
+.contact-info > p:first-child {
+  color: #c6a878;
+  letter-spacing: 3px;
+}
+
+.contact-info h2 {
+  font-size: 38px;
+  font-weight: normal;
+}
+
+.contact-info h4 {
+  color: #c6a878;
+}
+
+.contact-info p {
+  color: #aaa;
+}
+
+.contact-form {
+  width: 50%;
+}
+
+.contact-form input,
+.contact-form textarea {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin: 15px 0;
+  background: #191713;
+  border: 1px solid #49443b;
+  color: white;
+  box-sizing: border-box;
+}
+
+.contact-form textarea {
+  height: 120px;
+}
+
+.contact-form button {
+  padding: 15px 25px;
+  background: #c6a878;
+  border: none;
+  cursor: pointer;
+}

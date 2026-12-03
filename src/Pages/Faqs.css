@@ -1,0 +1,29 @@
+.faqs {
+  background: #191713;
+  color: white;
+  padding: 80px 15%;
+}
+
+.faqs > p {
+  color: #c6a878;
+  letter-spacing: 3px;
+}
+
+.faqs h2 {
+  font-size: 40px;
+  font-weight: normal;
+}
+
+.faq-item {
+  border-bottom: 1px solid #49443b;
+  padding: 20px 0;
+}
+
+.faq-item h3 {
+  font-weight: normal;
+}
+
+.faq-item p {
+  color: #aaa;
+  line-height: 1.6;
+}

@@ -1,0 +1,44 @@
+.services {
+  background: #11100e;
+  color: white;
+  padding: 90px 8%;
+  text-align: center;
+}
+
+.small-title {
+  color: #c6a878;
+  letter-spacing: 3px;
+}
+
+.services h2 {
+  font-size: 38px;
+  font-family: Georgia, serif;
+  font-weight: normal;
+}
+
+.service-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 50px;
+}
+
+.service-card {
+  border: 1px solid #39342c;
+  padding: 30px 20px;
+  text-align: left;
+}
+
+.service-card span {
+  color: #c6a878;
+}
+
+.service-card h3 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+}
+
+.service-card p {
+  color: #aaa;
+  line-height: 1.7;
+}

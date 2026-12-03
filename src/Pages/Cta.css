@@ -1,0 +1,28 @@
+.cta {
+  background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d")
+    center/cover;
+
+  padding: 100px 20px;
+  text-align: center;
+  color: white;
+}
+
+.cta h2 {
+  font-size: 40px;
+  font-weight: normal;
+}
+
+.cta p {
+  color: #ccc;
+}
+
+.cta a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 15px 30px;
+  background: #c6a878;
+  color: black;
+  text-decoration: none;
+}

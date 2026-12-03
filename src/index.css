@@ -11,3 +11,79 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #11100e;
+  color: white;
+}
+
+button,
+a {
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+  .header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .header nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .service-container {
+    grid-template-columns: 1fr;
+  }
+
+  .product-container {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-container {
+    grid-template-columns: 1fr;
+  }
+
+  .about,
+  .contact {
+    flex-direction: column;
+  }
+
+  .about-image,
+  .about-content,
+  .contact-info,
+  .contact-form {
+    width: 100%;
+  }
+
+  .review-container {
+    flex-direction: column;
+  }
+
+  .review-card {
+    width: 100%;
+  }
+
+  .footer {
+    grid-template-columns: 1fr;
+  }
+
+  .copyright {
+    grid-column: 1;
+  }
+
+}

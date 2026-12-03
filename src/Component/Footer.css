@@ -1,0 +1,36 @@
+.footer {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 30px;
+  padding: 60px 8%;
+  background: #090908;
+  color: white;
+}
+
+.footer h2 {
+  color: #c6a878;
+  letter-spacing: 4px;
+}
+
+.footer h3 {
+  color: #c6a878;
+}
+
+.footer a {
+  display: block;
+  color: #aaa;
+  text-decoration: none;
+  margin: 12px 0;
+}
+
+.footer p {
+  color: #aaa;
+  line-height: 1.7;
+}
+
+.copyright {
+  grid-column: 1 / 4;
+  border-top: 1px solid #39342c;
+  padding-top: 20px;
+  text-align: center;
+}

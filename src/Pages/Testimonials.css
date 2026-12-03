@@ -1,0 +1,40 @@
+
+.testimonials {
+  background: #11100e;
+  color: white;
+  padding: 90px 8%;
+  text-align: center;
+}
+
+.testimonials > p {
+  color: #c6a878;
+  letter-spacing: 3px;
+}
+
+.testimonials h2 {
+  font-size: 38px;
+  font-family: Georgia, serif;
+  font-weight: normal;
+}
+
+.review-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.review-card {
+  width: 40%;
+  padding: 35px;
+  border: 1px solid #39342c;
+}
+
+.review-card p {
+  color: #aaa;
+  line-height: 1.7;
+}
+
+.review-card span {
+  color: #c6a878;
+}
